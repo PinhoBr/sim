@@ -1,0 +1,41 @@
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tela de Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+    <div class="container">
+    <img src="icone.png"  class="login-icone">
+        <h2>Login</h2>
+        
+            <form id="login" onsubmit="return val();">
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="digite seu email">
+                
+
+                <label for="password">Senha:</label>
+                <input type="password" id="password" name="password" placeholder="digite sua senha" >
+               <div class="esqueceu"><a href="#">esqueceu a senha?</a></div> 
+            </div>
+            <button type="submit">Login</button>
+        </form>
+    
+    <script src="script.js"></script>
+    <div class="social-login">
+        <p>Ou faça login com:</p>
+        <div class="social-icons">
+            <a href="#" class="social-icon">f</a>
+            <a href="#" class="social-icon">t</a>
+            <a href="#" class="social-icon">in</a>
+        </div>
+    </div>
+    <div class="signup-link">
+        Não tem uma conta? <a href="#">Cadastre-se</a>
+    </div>
+</div>
+</body>
+</html>
